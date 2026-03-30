@@ -1,0 +1,73 @@
+# 📊 Sales Performance Analysis Dashboard
+
+## 📌 Overview
+
+This project focuses on analyzing sales data to gain insights into business performance across different regions, categories, and time periods. The dashboard provides a clear visualization of key metrics such as sales, profit, quantity, and discounts.
+
+---
+
+## 🎯 Objectives
+
+* Analyze overall sales performance
+* Identify top-performing categories and products
+* Track monthly sales trends
+* Understand customer segments and shipping modes
+* Support data-driven decision making
+
+---
+
+## 📈 Key Insights
+
+* Technology category generates the highest sales
+* Sales show significant growth towards the end of the year
+* Consumer segment contributes the most revenue
+* Standard Class is the most commonly used shipping mode
+* Regional performance varies across Central, East, West, and South
+
+---
+
+## 🛠️ Tools & Technologies
+
+* MS Excel / Power BI (for dashboard & visualization)
+* SQL (for data querying – basic)
+* Python (optional – for data handling basics)
+
+---
+
+## 📊 Dashboard Features
+
+* KPI cards (Sales, Profit, Quantity, Discount)
+* Sales by Category (Bar Chart)
+* Monthly Sales Trend (Line Chart)
+* Sales by Segment & Ship Mode (Donut Charts)
+* Regional Analysis (Map View)
+* Top Products Table
+
+---
+
+## 📂 Dataset
+
+The dataset includes:
+
+* Order Date
+* Sales
+* Profit
+* Category & Sub-Category
+* Customer Segment
+* Ship Mode
+* Region
+
+---
+
+## 🚀 Learning Outcomes
+
+* Gained understanding of data visualization techniques
+* Learned how to extract meaningful insights from raw data
+* Improved analytical thinking and interpretation skills
+
+---
+
+## 📎 Conclusion
+
+This project demonstrates how data analytics can be used to evaluate business performance and assist in strategic decision-making.
+
